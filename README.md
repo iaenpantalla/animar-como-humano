@@ -11,8 +11,8 @@ No lo descomprimas si vas a usarlo en la web o en la app de Claude.
 ## Instalar en Claude
 
 1. En **Settings › Capabilities**, activa la creación de archivos y la ejecución de código.
-2. Entra en [claude.ai/plugins](https://claude.ai/plugins) y pulsa **Add › Upload plugin**.
-3. Sube el ZIP.
+2. Entra en [claude.ai/plugins](https://claude.ai/plugins) y pulsa **Agregar › Subir plugin** (en inglés, **Add › Upload plugin**).
+3. Elige el ZIP y pulsa **Subir** (**Upload**).
 
 Si tu menú todavía dice **Customize**: Customize › Skills › + › Create skill › Upload a skill.
 
@@ -22,7 +22,7 @@ Si tu menú todavía dice **Customize**: Customize › Skills › + › Create s
 
 > Usa la skill animar-como-humano. Haz un plano de 5 segundos: un gato camina, ve un pepino y salta del susto. Formato 9:16.
 
-Recibirás un archivo HTML. Ábrelo en Chrome o Edge: ahí puedes ver la animación, añadir tu voz y descargar el video.
+Primero Claude te enseña una tabla con lo que va a pasar. Si te gusta, dile que sí; si no, cámbiala. Después recibirás un archivo HTML. Ábrelo en Chrome o Edge: ahí puedes ver la animación, añadir tu voz y descargar el video.
 
 ## Qué trae
 
